@@ -1,0 +1,7 @@
+bin/
+obj/
+win/
+.env*
+.vs/
+*.user
+*.pfx
